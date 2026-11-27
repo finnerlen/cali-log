@@ -1,6 +1,6 @@
 // Cali Log service worker: keeps the app usable offline.
 // Bump VERSION after uploading changed files so the phone fetches the new version.
-const VERSION = "cali-log-v8";
+const VERSION = "cali-log-v9";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
